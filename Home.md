@@ -1,5 +1,2 @@
-Welcome to the -1 wiki!
-
-
-
-111.聪明
+新地址www.111.com
+新地址2:www.222.com
